@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Java HTTP Server Test</h2>
+
+<button onclick="callHello()">Call /hello</button>
+<p id="result"></p>
+
+<script>
+function callHello() {
+    fetch("http://localhost:9010/hello")
+      .then(res => res.text())
+      .then(data => document.getElementById("result").innerHTML = data);
+}
+</script>
+
+</body>
+</html>
